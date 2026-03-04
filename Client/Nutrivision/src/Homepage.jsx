@@ -3,10 +3,14 @@
 const Homepage = () => {
   return (
     <div>
-        <nav className="">
-            <h1>Nutrivision</h1>
-            <button>Login</button>
-        </nav>
+          <nav className="flex justify-between items-center px-8 py-5">
+        <h1 className="text-2xl font-bold tracking-wide">
+          Nutri<span className="text-green-400">Vision</span>
+        </h1>
+        <button className="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-lg font-semibold transition">
+          Login
+        </button>
+      </nav>
         {/* Main Body */}
         <div className="" >
             <p>This is your ultimate diet guide!!</p>
